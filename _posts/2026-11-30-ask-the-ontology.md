@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ask the ontology, not the model"
-date: 2026-12-03 00:00:00 +0100
+date: 2026-11-30 00:00:00 +0100
 image: /images/ask-the-ontology-comic.jpg
 excerpt: "Most teams connect an LLM to their documents and hope the right chunks come back. An ontology compiled into a graph gives every role, and any model, answers that are deterministic, cheap and checkable."
 ---
