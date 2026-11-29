@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Diagram: what a team knows is written down as an ontology; the team's systems are read and compiled against it, checked, and loaded into a graph db holding meaning, facts and references to live systems; a read-only MCP server lets any model query it, and every role gets answers with sources." font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>Ask the ontology, not the model</title>
+<defs>
+<linearGradient id="brand" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#A8281E"/><stop offset="1" stop-color="#D2601A"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8A847F"/></marker>
+</defs>
+<rect width="1080" height="1350" fill="#FFFFFF"/>
+<rect width="1080" height="12" fill="url(#brand)"/>
+<rect y="1338" width="1080" height="12" fill="url(#brand)"/>
+<text x="60.0" y="96.0" font-size="58" fill="#1C1A19" font-weight="700">Ask the ontology,</text>
+<text x="60.0" y="160.0" font-size="58" fill="#1C1A19" font-weight="700">not the model.</text>
+<text x="60.0" y="208.0" font-size="26" fill="#5E5A57">A SaaS team's knowledge in one graph that every role can check.</text>
+<text x="60.0" y="262.0" font-size="22" fill="#5E5A57" font-weight="700">What your team knows</text>
+<text x="590.0" y="262.0" font-size="22" fill="#5E5A57" font-weight="700">Your systems, read-only</text>
+<rect x="60" y="278" width="430" height="104" rx="14" fill="#F4F2F0"/>
+<text x="84.0" y="320.0" font-size="23" fill="#1C1A19" font-style="italic">“Use case X needs setting Y.”</text>
+<text x="84.0" y="358.0" font-size="23" fill="#1C1A19" font-style="italic">“This test proves that variant.”</text>
+<rect x="590" y="278" width="111.7" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="645.9" y="307.6" font-size="21" fill="#1C1A19" text-anchor="middle">Orders</text>
+<rect x="713.7" y="278" width="145.2" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="786.3" y="307.6" font-size="21" fill="#1C1A19" text-anchor="middle">Catalogue</text>
+<rect x="870.9" y="278" width="97.0" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="919.4" y="307.6" font-size="21" fill="#1C1A19" text-anchor="middle">Tests</text>
+<rect x="590" y="338" width="94.1" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="637.0" y="367.6" font-size="21" fill="#1C1A19" text-anchor="middle">Config</text>
+<rect x="694.1" y="338" width="99.7" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="743.9" y="367.6" font-size="21" fill="#1C1A19" text-anchor="middle">Tickets</text>
+<rect x="803.8" y="338" width="113.9" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="860.7" y="367.6" font-size="21" fill="#1C1A19" text-anchor="middle">Run logs</text>
+<rect x="927.7" y="338" width="78.8" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="967.1" y="367.6" font-size="21" fill="#1C1A19" text-anchor="middle">Docs</text>
+<line x1="280" y1="384" x2="280" y2="420" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="294.0" y="408.0" font-size="20" fill="#5E5A57">written down as</text>
+<line x1="800" y1="384" x2="800" y2="420" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="814.0" y="408.0" font-size="20" fill="#5E5A57">read in a fixed order</text>
+<rect x="60" y="424" width="430" height="266" rx="16" fill="#FBEDEA" stroke="#A8281E" stroke-width="2"/>
+<path d="M76,424 H474 A16,16 0 0 1 490,440 V480 H60 V440 A16,16 0 0 1 76,424 Z" fill="#A8281E"/>
+<rect x="60" y="424" width="430" height="266" rx="16" fill="none" stroke="#A8281E" stroke-width="2"/>
+<text x="84.0" y="463.0" font-size="32" fill="#FFFFFF" font-weight="700">Ontology</text>
+<circle cx="90" cy="514.4" r="4.5" fill="#A8281E"/>
+<text x="106.0" y="522.0" font-size="23" fill="#1C1A19">what each thing is, and its grain</text>
+<circle cx="90" cy="551.4" r="4.5" fill="#A8281E"/>
+<text x="106.0" y="559.0" font-size="23" fill="#1C1A19">what each link means</text>
+<circle cx="90" cy="588.4" r="4.5" fill="#A8281E"/>
+<text x="106.0" y="596.0" font-size="23" fill="#1C1A19">what must never go where</text>
+<circle cx="90" cy="625.4" r="4.5" fill="#A8281E"/>
+<text x="106.0" y="633.0" font-size="23" fill="#1C1A19">one name for each concept</text>
+<circle cx="90" cy="662.4" r="4.5" fill="#A8281E"/>
+<text x="106.0" y="670.0" font-size="23" fill="#1C1A19">every fact keeps its source</text>
+<rect x="590" y="424" width="430" height="266" rx="16" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<path d="M606,424 H1004 A16,16 0 0 1 1020,440 V480 H590 V440 A16,16 0 0 1 606,424 Z" fill="#D2601A"/>
+<rect x="590" y="424" width="430" height="266" rx="16" fill="none" stroke="#D2601A" stroke-width="2"/>
+<text x="614.0" y="463.0" font-size="32" fill="#FFFFFF" font-weight="700">Build + checks</text>
+<circle cx="620" cy="514.4" r="4.5" fill="#D2601A"/>
+<text x="636.0" y="522.0" font-size="23" fill="#1C1A19">compile against the ontology</text>
+<circle cx="620" cy="551.4" r="4.5" fill="#D2601A"/>
+<text x="636.0" y="559.0" font-size="23" fill="#1C1A19">structure, references, IDs</text>
+<circle cx="620" cy="588.4" r="4.5" fill="#D2601A"/>
+<text x="636.0" y="596.0" font-size="23" fill="#1C1A19">no secrets, no personal data</text>
+<circle cx="620" cy="625.4" r="4.5" fill="#D2601A"/>
+<text x="636.0" y="633.0" font-size="23" fill="#1C1A19">warn, never guess a link</text>
+<circle cx="620" cy="662.4" r="4.5" fill="#D2601A"/>
+<text x="636.0" y="670.0" font-size="23" fill="#1C1A19">same inputs, same graph</text>
+<line x1="490" y1="557" x2="586" y2="557" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="540.0" y="545.0" font-size="20" fill="#5E5A57" text-anchor="middle">defines</text>
+<line x1="280" y1="690" x2="280" y2="738" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="294.0" y="722.0" font-size="20" fill="#5E5A57">meaning</text>
+<line x1="650" y1="690" x2="650" y2="738" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="664.0" y="722.0" font-size="20" fill="#5E5A57">facts, if every check passes</text>
+<rect x="60" y="742" width="640" height="208" rx="16" fill="#FDF0E6" stroke="#D2601A" stroke-width="2"/>
+<text x="84.0" y="784.0" font-size="30" fill="#1C1A19" font-weight="700">Graph db</text>
+<text x="234.2" y="784.0" font-size="21" fill="#5E5A57">meaning, facts and references</text>
+<line x1="213" y1="828.0" x2="239" y2="828.0" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="367" y1="828.0" x2="393" y2="828.0" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="521" y1="828.0" x2="547" y2="828.0" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="213" y1="910.0" x2="239" y2="910.0" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="367" y1="910.0" x2="393" y2="910.0" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="149.0" y1="850" x2="149.0" y2="888" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="457.0" y1="850" x2="457.0" y2="888" stroke="#D2601A" stroke-width="2.5"/>
+<line x1="611.0" y1="850" x2="611.0" y2="888" stroke="#D2601A" stroke-width="2.5"/>
+<rect x="85" y="806" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="149.0" y="835.6" font-size="21" fill="#1C1A19" text-anchor="middle">Customer</text>
+<rect x="239" y="806" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="303.0" y="835.6" font-size="21" fill="#1C1A19" text-anchor="middle">Use case</text>
+<rect x="393" y="806" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="457.0" y="835.6" font-size="21" fill="#1C1A19" text-anchor="middle">Variant</text>
+<rect x="547" y="806" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="611.0" y="835.6" font-size="21" fill="#1C1A19" text-anchor="middle">Setting</text>
+<rect x="85" y="888" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="149.0" y="917.6" font-size="21" fill="#1C1A19" text-anchor="middle">Tenant</text>
+<rect x="239" y="888" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="303.0" y="917.6" font-size="21" fill="#1C1A19" text-anchor="middle">Run</text>
+<rect x="393" y="888" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="457.0" y="917.6" font-size="21" fill="#1C1A19" text-anchor="middle">Test</text>
+<rect x="547" y="888" width="128" height="44" rx="22" fill="#FFFFFF" stroke="#D2601A" stroke-width="2"/>
+<text x="611.0" y="917.6" font-size="21" fill="#1C1A19" text-anchor="middle">Ticket</text>
+<rect x="812" y="778" width="208" height="168" rx="16" fill="#FFFFFF" stroke="#8A847F" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="834.0" y="816.0" font-size="24" fill="#1C1A19" font-weight="700">Fetched live</text>
+<circle cx="840" cy="849" r="4" fill="#8A847F"/>
+<text x="854.0" y="856.0" font-size="22" fill="#5E5A57">tickets</text>
+<circle cx="840" cy="881" r="4" fill="#8A847F"/>
+<text x="854.0" y="888.0" font-size="22" fill="#5E5A57">logs</text>
+<circle cx="840" cy="913" r="4" fill="#8A847F"/>
+<text x="854.0" y="920.0" font-size="22" fill="#5E5A57">dashboards</text>
+<line x1="700" y1="910.0" x2="808" y2="910.0" stroke="#8A847F" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#ah)"/>
+<text x="756.0" y="898.0" font-size="20" fill="#5E5A57" text-anchor="middle">reference</text>
+<line x1="380" y1="950" x2="380" y2="992" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="394.0" y="978.0" font-size="20" fill="#5E5A57">deterministic, no LLM, milliseconds</text>
+<rect x="60" y="996" width="640" height="154" rx="16" fill="#F4F2F0" stroke="#8A847F" stroke-width="2"/>
+<text x="84.0" y="1040.0" font-size="30" fill="#1C1A19" font-weight="700">MCP server</text>
+<text x="271.6" y="1040.0" font-size="21" fill="#5E5A57">tools and skills, read-only</text>
+<rect x="84" y="1070" width="190.0" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="179.0" y="1099.6" font-size="21" fill="#1C1A19" text-anchor="middle">read the schema</text>
+<rect x="284.0" y="1070" width="171.8" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="369.9" y="1099.6" font-size="21" fill="#1C1A19" text-anchor="middle">named queries</text>
+<rect x="465.8" y="1070" width="202.6" height="44" rx="10" fill="#FFFFFF" stroke="#D8D3CE" stroke-width="1.5"/>
+<text x="567.1" y="1099.6" font-size="21" fill="#1C1A19" text-anchor="middle">follow a reference</text>
+<rect x="812" y="996" width="208" height="154" rx="16" fill="#EAF3FB" stroke="#0B6FBF" stroke-width="2"/>
+<text x="834.0" y="1040.0" font-size="30" fill="#1C1A19" font-weight="700">Any model</text>
+<text x="834.0" y="1076.0" font-size="21" fill="#1C1A19">picks the tool,</text>
+<text x="834.0" y="1104.0" font-size="21" fill="#1C1A19">explains the rows</text>
+<text x="834.0" y="1134.0" font-size="21" fill="#0B6FBF" font-weight="700">replaceable</text>
+<line x1="700" y1="1073" x2="808" y2="1073" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="756.0" y="1061.0" font-size="20" fill="#5E5A57" text-anchor="middle">tools</text>
+<line x1="916.0" y1="1150" x2="916.0" y2="1190" stroke="#8A847F" stroke-width="2.5"/>
+<line x1="102.84375" y1="1190" x2="916.0" y2="1190" stroke="#8A847F" stroke-width="2.5"/>
+<line x1="102.8" y1="1190" x2="102.8" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="221.8" y1="1190" x2="221.8" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="335.0" y1="1190" x2="335.0" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="457.4" y1="1190" x2="457.4" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="574.6" y1="1190" x2="574.6" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="672.3" y1="1190" x2="672.3" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="774.0" y1="1190" x2="774.0" y2="1211" stroke="#8A847F" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="60.0" y="1176.0" font-size="22" fill="#5E5A57" font-weight="700">Every role gets answers with sources, new joiners too</text>
+<rect x="60" y="1214" width="85.7" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="102.8" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">Sales</text>
+<rect x="155.7" y="1214" width="132.2" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="221.8" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">Architects</text>
+<rect x="297.9" y="1214" width="74.2" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="335.0" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">R&amp;D</text>
+<rect x="382.1" y="1214" width="150.5" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="457.4" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">Engineering</text>
+<rect x="542.6" y="1214" width="64" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="574.6" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">QA</text>
+<rect x="616.6" y="1214" width="111.3" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="672.3" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">Support</text>
+<rect x="738.0" y="1214" width="72.0" height="44" rx="22" fill="#FFFFFF" stroke="#1C1A19" stroke-width="1.5"/>
+<text x="774.0" y="1243.6" font-size="21" fill="#1C1A19" text-anchor="middle">Ops</text>
+<text x="60.0" y="1302.0" font-size="20" fill="#5E5A57">Invented SaaS team, for illustration</text>
+<text x="1020.0" y="1302.0" font-size="20" fill="#5E5A57" text-anchor="end">Klaus Kesseler · klauskesseler.github.io</text>
+</svg>
