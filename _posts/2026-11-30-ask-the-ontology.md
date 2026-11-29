@@ -106,17 +106,6 @@ None of the three layers is tied to a vendor:
 
 Swap the model and nothing in the graph changes. In my [last post](/2026/open-weights-owned-speed/) I wrote that the model is the replaceable part. This is what makes it replaceable: the knowledge it needs doesn't live inside the model, or inside one vendor's vector store.
 
-## The arithmetic
-
-Two jobs show the difference best: setting up and certifying a new tenant, and handing it over to operations. Rounded, for a mid-size tenant:
-
-| Job | Manual | Supervised, with the ontology | Where the time goes |
-|---|---|---|---|
-| New tenant: deployment and certification | about 3 weeks | about 1 week | Scope, settings, test selection and the evidence report become queries that a person reviews. The test runs themselves take as long as they take. |
-| Handover to ops | about 2 weeks, counting the follow-up questions | about 2 days | The tenant's slice of the graph is the handover. Ops asks the graph first, and the delivery team only for what isn't there. |
-
-Review never reaches zero: "supervised" means a person approves scope, settings and the certificate. And the handover saving doesn't fade when the delivery team moves on, because the answers stay in the graph.
-
 ## What it costs, and where it doesn't help
 
 - **A tailored schema takes time.** The ontologies that worked well for me were tailored to the team's domain rather than taken from a generic model, and that is exactly why one takes a while to build. Getting the grain wrong is easy and undoing it is not; the settings-bag fix above was one of mine. The ontology and pipeline pay back across tenants, not on the first one.
@@ -127,11 +116,10 @@ Review never reaches zero: "supervised" means a person approves scope, settings 
 ## What I'd do
 
 1. Pick one domain and write down the questions three roles ask most. Questions before schema.
-2. Write the ontology as text: for every node its grain, ID, links with cardinality, and what must never be stored on it.
-3. Build from read-only sources with checks before load. Fail the build on a broken reference; warn, don't guess, on an unmatched one.
-4. Keep explanations in documents and payloads in their own systems. Store references.
-5. Expose named, tested queries per role through a read-only MCP server. Let the model pick the tool and fill in the parameters.
-6. Version the ontology, and date every document that describes it. A description that names the version it describes can be checked; one that doesn't can't.
+2. Build from read-only sources with checks before load. Fail the build on a broken reference; warn, don't guess, on an unmatched one.
+3. Keep explanations in documents and payloads in their own systems. Store references.
+4. Expose named, tested queries per role through a read-only MCP server. Let the model pick the tool and fill in the parameters.
+5. Version the ontology, and date every document that describes it. A description that names the version it describes can be checked; one that doesn't can't.
 
 Don't ask the model what's true. Ask the ontology, and let the model explain the answer. You can trust the result because you built what produces it, and every row tells you where it came from.
 
