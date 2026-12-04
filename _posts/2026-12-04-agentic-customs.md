@@ -22,7 +22,7 @@ Three layers keep an agent in line. They differ in who owns them, how they behav
 | Harness | Prompts, tools, the loop, self-checks | Whoever builds the agent | Probabilistic | Yes | Inside the next model |
 | Customs | Deterministic checks on everything that crosses the agent's boundary | You, or an independent party | Deterministic | No | Outside, for good |
 
-The first two get better with every model release. That's good, and it isn't enough, because they improve at the same pace as the thing they're supposed to restrain. Customs shouldn't care how smart the agent is. It checks what crosses the border: which tools the agent may load, which hosts it may call, which credentials it can reach, which actions need a human. Same input, same decision, every time. In the cartoon it's the Agentic Customs Department.
+The first two get better with every model release. That's good, and it isn't enough, because they improve at the same pace as the thing they're supposed to restrain. Customs shouldn't care how smart the agent is. It checks what crosses the border: which tools the agent may load, which hosts it may call, which credentials it can reach, which actions need a human. Same input, same decision, every time. In the cartoon it's the "Agentic Customs Department".
 
 ## You can't sweet-talk an X-ray machine
 
@@ -59,6 +59,10 @@ The catch: humans are a weak guard when they're asked too often. In Anthropic's 
 - **Customs only stops what it was built to see.** New tools, new hosts and new kinds of damage need new rules. Treat the policy like code, with reviews and tests.
 - **Too strict, and people route around it.** In the same Anthropic data, a quarter of interactive Claude Code sessions start with permission checks switched off. A customs that blocks useful work trains people to find the side door.
 - **Deterministic isn't complete.** It can't stop an agent from doing exactly what it's allowed to, badly. That's what evals and review are for.
+
+## Still early
+
+The principle, deterministic checks outside the model, is the part I'd bet on. The tools to build it are another matter. This whole field is still moving fast, and I expect very different solutions in 2027. Sensitive data is a good example: customs decides what crosses the border, but an agent that has to work with personal or regulated data needs a completely different kind of sandbox. That's for another post.
 
 ## What I'd do
 
