@@ -83,9 +83,21 @@ Most of those bytes are already on the wire. OpenSSL 3.5 clients and current bro
 - **Hybrid only protects what comes after.** Traffic recorded before the switch stays wherever it was filed.
 - **768 isn't the top level.** The lattice review group recommends the highest security level you can afford, and the NSA wants ML-KEM-1024 for national security systems. X25519MLKEM768 is what clients and endpoints widely support today.
 
+## Make it a standing check, not a project
+
+Everything above is a snapshot. In the week I wrote it, two companies moved their timelines and a browser changed its trust rules. A one-off assessment is out of date before the slides are finished. Crypto posture is a property of your system that can regress, like latency or test coverage, so treat it the same way:
+
+- **Turn the checks into tests.** The commands above fit in one small script: the negotiated group for every endpoint you call, the OpenSSL version in every image, the policy on every listener, the key type of every certificate authority in your chains, the signing algorithm of every token issuer. Run it every night and in CI, and fail the build when something falls back to a single lock.
+- **Block regressions at the source.** A policy-as-code rule on your templates (cfn-guard, OPA or Checkov) can reject a listener with a classical policy, or an image below OpenSSL 3.5, before it's merged. Teams create load balancers faster than anyone reviews them.
+- **Measure what's actually negotiated.** An endpoint that offers the double lock isn't the same as clients that use it. Application Load Balancer connection logs record the key exchange of every connection. Track the share of hybrid handshakes over time, and go after the clients that stay classical.
+- **Keep a vendor register.** One line per vendor: what it negotiates today, what it signs with, and its dates for ML-KEM and ML-DSA. Review it every quarter, and put the dates into contracts and renewals.
+- **Let an agent read the results, not decide them.** A scheduled agent can rerun the script, compare the results with last week's, read vendor changelogs and draft the tickets. The pass or fail stays in the script. The agent explains the difference.
+
+The next "AI found a weakness" announcement will come. When it does, last night's run should already answer the first question: where are we still single-locked?
+
 ## What I'd do
 
-1. **Check today.** Run the two commands above against your own images and endpoints.
+1. **Check today, then schedule it.** Run the two commands above against your own images and endpoints, then put them into a nightly job.
 2. **Switch listeners this week.** Move load balancers to a PQ policy in your templates, after a test with your oldest clients.
 3. **Fix certificate chains before March.** Look for P-256 certificate authorities, and move server keys off P-256.
 4. **Rebuild on OpenSSL 3.5 or later.** For Python that means Debian 13 based images.
@@ -105,7 +117,7 @@ They keep everything. Make sure to double-lock your door.
 - Google, [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/), 3 December 2026: P-256 certificate authorities distrusted from 15 March 2027.
 - Cloudflare, [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), 3 December 2026, and [Building a post-quantum certificate authority with Merkle Tree Certificates](https://blog.cloudflare.com/pq-ca-with-mtcs/): post-quantum certificates targeted for early 2027.
 - MIT Technology Review, [Anthropic's bombshell cryptography breakthrough is kind of fine, actually](https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually), 1 December 2026, and CSO Online, [Anthropic's AI-driven cryptography breakthrough puts enterprise crypto-agility to the test](https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html), 1 December 2026: the lattice papers and the review group's assessment.
-- AWS, [Application and Network Load Balancers now support post-quantum key exchange for TLS](https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls), 21 November 2025, and [Security policies for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html): PQ policies, console and CLI/CloudFormation/CDK defaults.
+- AWS, [Application and Network Load Balancers now support post-quantum key exchange for TLS](https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls), 21 November 2025, and [Security policies for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html): PQ policies, console and CLI/CloudFormation/CDK defaults, key exchange in connection logs.
 - AWS, [Authenticate users using an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/listener-authenticate-users.html): ES256 on `x-amzn-oidc-data`, signer check, security groups.
 - AWS, [Post-quantum TLS in Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/pqtls.html), and [ML-KEM post-quantum TLS now supported in AWS KMS, ACM, and Secrets Manager](https://aws.amazon.com/blogs/security/ml-kem-post-quantum-tls-now-supported-in-aws-kms-acm-and-secrets-manager): hybrid key exchange, 80 to 150 microseconds of extra compute.
 - OpenSSL, [OpenSSL 3.5 alpha release announcement](https://openssl-library.org/post/2025-03-11-openssl-3.5-alpha/): default key shares X25519MLKEM768 and X25519.
