@@ -58,17 +58,7 @@ About 2.3 KB more per handshake and a fraction of a millisecond of compute, once
 - **The 256-bit reading is an interpretation**, not a published attack. The official assessment is still "no immediate and widespread threat".
 - **The double lock only protects what comes after.** Traffic recorded before the switch stays wherever it was filed.
 
-## Make it a standing check, not a project
-
-In the week I wrote this, two companies moved their timelines and a browser changed its trust rules. A one-off assessment is out of date before the slides are finished. Treat crypto posture like latency or test coverage: something that can regress.
-
-- **Turn the checks into tests.** Negotiated key exchange per endpoint, OpenSSL version per image, policy per listener, key type per certificate authority, signing algorithm per token issuer. Run them every night and in CI, and fail the build when something falls back to a single lock.
-- **Block regressions at the source.** A policy-as-code rule can reject a classical listener or an outdated image before it's merged.
-- **Measure what's actually used.** AWS load balancer connection logs record the key exchange of every connection. Track the share of double-locked ones and chase the clients that stay classical.
-- **Keep a vendor register.** What each vendor supports today, and its dates for post-quantum key exchange and signatures. Review it every quarter and put the dates into contracts.
-- **Let an agent read the results, not decide them.** A scheduled agent can rerun the checks, compare them with last week's and draft the tickets. Pass or fail stays in the script.
-
-The next "AI found a weakness" announcement will come. When it does, last night's run should already answer the first question: where are we still single-locked?
+And don't make this a one-off project: turn the checks into a nightly test that fails the day something falls back to a single lock.
 
 They keep everything. Make sure to double-lock your door.
 
