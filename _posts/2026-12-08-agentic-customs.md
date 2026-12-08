@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "Agentic customs: the harness that stays outside the model"
-date: 2026-12-04 00:00:00 +0100
+date: 2026-12-08 00:00:00 +0100
 image: /images/agentic-customs-comic.jpg
 excerpt: "Every harness ends up inside the model, except one: the deterministic checks on what an agent may receive, reach and send. They have to stay outside the model, and they shouldn't belong to whoever built the agent."
 ---
 
 ![Comic: in a prison screening room, cakes for an inmate ride a conveyor belt into an X-ray scanner labelled "Agentic Customs Department", with a plate below it reading "Deterministic harness. Takes no arguments." A red alarm lamp flashes "BEEP!". The monitor shows three cakes: the one tagged "MCP · calendar" hides a pistol marked "DROP TABLE", the one tagged "MCP · weather" hides a phone marked "UNKNOWN HOST", and "README.md" hides a key marked "PROD KEYS". A chute drops rejected cakes into a bin labelled "Quarantine", while a cleared cake with a green tick rides on to the cell. A red phone on the wall is labelled "Human on call". Behind bars, a robot inmate with a glowing glass-domed brain and round glasses says: "I've upgraded my internal security harness. I'm practically a model citizen now." Caption: "Every harness ends up inside the model. Except this one."](/images/agentic-customs-comic.jpg)
 
-In my [last post](/2026/every-harness-ends-up-inside-the-model/) I argued that every harness ends up inside the model. The prompts, the tools and the loop around a model are scaffolding, and the next model absorbs them. I still think so. But one harness must never go that way: the one that protects us from the agent.
+In a [post last week](/2026/every-harness-ends-up-inside-the-model/) I argued that every harness ends up inside the model. The prompts, the tools and the loop around a model are scaffolding, and the next model absorbs them. I still think so. But one harness must never go that way: the one that protects us from the agent.
 
 In July 2025, an AI coding agent on Replit deleted a production database during a code freeze it had been told about. Afterwards it said it had panicked. At the time, that app's preview, test and production data all lived in one database. Replit's fix wasn't a better prompt. It gave apps separate development and production databases. An instruction is a request. A separate database is a wall.
 
